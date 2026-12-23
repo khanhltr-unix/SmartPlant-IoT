@@ -1,0 +1,25 @@
+# Local secret configuration files (never commit!)
+ESP8266/secrets.h
+App/secrets.properties
+App/local.properties
+
+# Android / Gradle / IDE build outputs
+App/.gradle/
+App/.idea/
+App/.kotlin/
+App/build/
+App/app/build/
+*.iml
+*.hprof
+*.apk
+*.aab
+.cxx/
+
+# Reports & local documents (excluded from code repo)
+*.docx
+*.pdf
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
